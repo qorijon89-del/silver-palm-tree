@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.pogoda",
   "title": "pogoda",
-  "version": "1.5",
-  "code": 6,
-  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.pogoda-v1.5-6\/com.pogoda-1.5.apk",
-  "size": 6552363,
-  "sha256": "3198825f1ed4acfaddce5ce63086ab3d692c2509de7e51661cf5679ad9a05033",
-  "notes": "Исправлена ошибка."
+  "version": "1.6",
+  "code": 7,
+  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.pogoda-v1.6-7\/com.pogoda-1.6.apk",
+  "size": 6573348,
+  "sha256": "38e05ab067d9c1f882ce7b7c7dd43ea4a8072f1c37b0ff863d7d86e48975f2ea",
+  "notes": "В эту версию добавлен виджет и исправлены ошибки."
 }
