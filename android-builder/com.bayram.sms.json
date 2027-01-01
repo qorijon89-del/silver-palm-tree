@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.bayram.sms",
   "title": "smstj",
-  "version": "1.6",
-  "code": 7,
-  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.6-7\/com.bayram.sms-1.6.apk",
-  "size": 2432784,
-  "sha256": "3ed096989fa290a2a683da272967c2c8b4a7f5e3369586922370e7c52abb78ec",
-  "notes": "В этой версии ошибки были исправлены."
+  "version": "1.7",
+  "code": 8,
+  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.7-8\/com.bayram.sms-1.7.apk",
+  "size": 2445072,
+  "sha256": "9e2cb8574008aa16b82f8283f7d1a4f2e72d750998dfcfbbb6ecb822b7c56c9e",
+  "notes": "Ошибки исправлены и добавлены новые настройки."
 }
