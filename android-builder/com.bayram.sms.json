@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.bayram.sms",
   "title": "bayram sms",
-  "version": "1.2",
-  "code": 3,
-  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.2-3\/com.bayram.sms-1.2.apk",
-  "size": 2420496,
-  "sha256": "df98a48c5057ff745405d5fa26ec03c7008ea0f55655c529cd4492d4007e5d39",
-  "notes": "Ошибки были исправлены, а также добавлены русский, персидский и английский языки."
+  "version": "1.3",
+  "code": 4,
+  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.3-4\/com.bayram.sms-1.3.apk",
+  "size": 2428688,
+  "sha256": "a6ac9a589abd5d5eee90706cc932f3ffb563f7a3fe6cc4622763edf6e13133d4",
+  "notes": "Ошибки исправлены, добавлена новая функция."
 }
