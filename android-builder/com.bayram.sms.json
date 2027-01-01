@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "com.bayram.sms",
-  "title": "bayram sms",
-  "version": "1.3",
-  "code": 4,
-  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.3-4\/com.bayram.sms-1.3.apk",
-  "size": 2428688,
-  "sha256": "a6ac9a589abd5d5eee90706cc932f3ffb563f7a3fe6cc4622763edf6e13133d4",
-  "notes": "Ошибки исправлены, добавлена новая функция."
+  "title": "smstj",
+  "version": "1.5",
+  "code": 6,
+  "url": "https:\/\/github.com\/qorijon89-del\/silver-palm-tree\/releases\/download\/com.bayram.sms-v1.5-6\/com.bayram.sms-1.5.apk",
+  "size": 2432784,
+  "sha256": "03ebbd2853e2abe2884120a15c4f4656957725f0848bfc9d2f725995fd08b76b",
+  "notes": "В этой версии вы можете зайти в настройки телефона Настройте звуки для своих сим-карт. При отправке SMS вы можете использовать список своих контактов Выберите имя и номер, затем отправьте SMS."
 }
